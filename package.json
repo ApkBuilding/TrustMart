@@ -1,0 +1,19 @@
+{
+  "name": "trustmarty",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Bangladesh-focused multi-vendor marketplace foundation",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test",
+    "check": "node --check server.js && node --check public/app.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "helmet": "^8.0.0",
+    "express-rate-limit": "^7.5.0"
+  }
+}
